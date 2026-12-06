@@ -14,5 +14,5 @@ The goal of this project is to clean, reformat, and normalize the raw dataset in
 │   ├── client.csv              # Cleaned client demographic data
 │   ├── campaign.csv            # Cleaned marketing campaign interaction data
 │   └── economics.csv           # Cleaned macroeconomic indicators
-├── notebook.ipynb              # Jupyter Notebook containing the ETL & cleaning pipeline
+├── main.py              # Jupyter Notebook containing the ETL & cleaning pipeline
 └── README.md                   # Project documentation
