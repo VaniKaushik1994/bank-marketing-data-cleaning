@@ -16,3 +16,7 @@ The goal of this project is to clean, reformat, and normalize the raw dataset in
 │   └── economics.csv           # Cleaned macroeconomic indicators
 ├── main.py              # Jupyter Notebook containing the ETL & cleaning pipeline
 └── README.md                   # Project documentation
+
+How to run the code:
+1. Install Pandas: python -m pip install pandas / pip install pandas
+2. Install Numpy: python -m pip install numpy / pip install numpy
