@@ -1,2 +1,18 @@
-# bank-marketing-data-cleaning
-Cleaning Bank Marketing Campaign Data
+# Bank Marketing Campaign Data Cleaning & ETL Pipeline
+
+## 📌 Project Overview
+Personal loans are a major revenue stream for banks. To optimize future marketing campaigns, a UK-based bank collected customer data from a recent personal loan campaign (`bank_marketing.csv`). 
+
+The goal of this project is to clean, reformat, and normalize the raw dataset into three structured tables (`client.csv`, `campaign.csv`, and `economics.csv`) with strict data types. This normalized schema allows the bank to smoothly ingest the data into a **PostgreSQL database** and easily append results from future campaigns.
+
+---
+
+## 📂 Repository Structure
+```text
+├── data/
+│   ├── bank_marketing.csv      # Raw input dataset
+│   ├── client.csv              # Cleaned client demographic data
+│   ├── campaign.csv            # Cleaned marketing campaign interaction data
+│   └── economics.csv           # Cleaned macroeconomic indicators
+├── notebook.ipynb              # Jupyter Notebook containing the ETL & cleaning pipeline
+└── README.md                   # Project documentation
