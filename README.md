@@ -10,12 +10,14 @@ The goal of this project is to clean, reformat, and normalize the raw dataset in
 ## 📂 Repository Structure
 ```text
 ├── data/
-│   ├── bank_marketing.csv      # Raw input dataset
-│   ├── client.csv              # Cleaned client demographic data
-│   ├── campaign.csv            # Cleaned marketing campaign interaction data
-│   └── economics.csv           # Cleaned macroeconomic indicators
-├── main.py              # Jupyter Notebook containing the ETL & cleaning pipeline
-└── README.md                   # Project documentation
+│   ├── input/                     # Raw input dataset   
+│     ├── bank_marketing.csv       # Raw input dataset
+│   ├── output/                    # Cleaned client demographic data
+|       ├── client.csv             # Cleaned client demographic data
+│       ├── campaign.csv           # Cleaned marketing campaign interaction data
+│       └── economics.csv          # Cleaned macroeconomic indicators
+├── main.py                        # Jupyter Notebook containing the ETL & cleaning pipeline
+└── README.md                      # Project documentation
 
 How to run the code:
 1. Install Pandas: python -m pip install pandas / pip install pandas
